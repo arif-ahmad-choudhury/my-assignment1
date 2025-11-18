@@ -12,7 +12,7 @@ JavaScript-এর মতোই কাজ করবে, TypeScript কোন ট�
 
 সহজভাবে বললে:
 
-"এখানে যেকোনো value দিতে পারি । Number, String, Boolean—সব।"
+"এখানে যেকোনো value দিতে পারি। Number, String, Boolean—সব।"
 
 2️⃣ উদাহরণ
 let x: any = undefined; // প্রথমে undefined value রাখা হলো
